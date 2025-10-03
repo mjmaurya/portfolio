@@ -1,0 +1,25 @@
+.brand-name{
+    font-weight: 700;
+    font-size: 3rem;
+    background-image: url('../../../public/India.png');
+    background-size: contain;
+    background-clip: text;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+/* Nav bar left right padding for large screen */
+@media screen and (min-width: 992px) {
+    .navbar{
+        padding-left: 3rem;
+        padding-right: 3rem;
+    }
+}
+
+/* Nav bar left right padding for medium or small screen  */
+@media screen and (max-width: 991px) {
+    .navbar{
+        padding-left: 1rem;
+        padding-right: 1rem;
+    }
+}
